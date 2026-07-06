@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="180dp"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    android:clipToOutline="true"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:padding="6dp"
+    android:background="@drawable/plan_progress_card"
+    android:elevation="8dp"
+    android:layout_margin="8dp"
+    android:outlineProvider="background">
+
+    <!-- Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="8dp">
+
+            <TextView
+                android:id="@+id/exerciseName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Exercise Name"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/secondary_500"/>
+
+            <!-- Add button with elevation -->
+            <FrameLayout
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:elevation="8dp"
+                android:outlineProvider="background"
+                android:clipToOutline="true"
+                android:layout_marginStart="8dp">
+
+                <ImageButton
+                    android:id="@+id/addButton"
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:background="@drawable/add"
+                    android:scaleType="centerInside"
+                    android:padding="6dp"/>
+            </FrameLayout>
+        </LinearLayout>
+
+        <!-- Details -->
+        <TextView
+            android:id="@+id/exerciseMuscle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Muscle: Chest"
+            android:textColor="@color/secondary_400"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/exerciseEquipment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Equipment: Dumbbell"
+            android:textColor="@color/secondary_400"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/exerciseDifficulty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Difficulty: Beginner"
+            android:textColor="@color/secondary_400"
+            android:textSize="14sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:id="@+id/exerciseCalories"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calories: 120 kcal"
+            android:textColor="@color/secondary_400"
+            android:textSize="14sp"/>
+
+    </LinearLayout>
+
+</FrameLayout>

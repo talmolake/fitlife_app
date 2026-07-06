@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:id="@+id/exercises_activity"
+    android:scrollbars="none">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/exercises_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Exercises"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+        <HorizontalScrollView
+            android:id="@+id/plans"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:scrollbars="none"
+            android:background="@drawable/horizontal_scroll_view_bg"
+            android:paddingHorizontal="2dp"
+            android:layout_marginBottom="16dp"
+            android:layout_margin="8dp"
+            android:elevation="8dp"
+            android:outlineProvider="background"
+            android:clipToOutline="true">
+
+            <LinearLayout
+                android:id="@+id/buttons_container"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:padding="8dp"/>
+        </HorizontalScrollView>
+
+        <TextView
+            android:id="@+id/empty_exercises_message"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No exercises available."
+            android:gravity="center"
+            android:visibility="gone"
+            android:padding="20dp"
+            android:textSize="16sp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/exercises_list"
+            android:layout_width="match_parent"
+            android:layout_height="800dp"
+            android:nestedScrollingEnabled="false"
+            android:overScrollMode="never"/>
+
+    </LinearLayout>
+
+</ScrollView>

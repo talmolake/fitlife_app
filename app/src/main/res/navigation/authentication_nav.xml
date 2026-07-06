@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/authentication_nav"
+    app:startDestination="@id/welcomeFragment">
+
+    <fragment
+        android:id="@+id/welcomeFragment"
+        android:name="com.example.fitmeapp.AuthActivity.WelcomeFragment"
+        android:label="welcome">
+        <action
+            android:id="@+id/welcome_to_login"
+            app:destination="@+id/loginFragment"
+            />
+        <action
+            android:id="@+id/welcome_to_reg"
+            app:destination="@+id/registrationFrag"/>
+    </fragment>
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.fitmeapp.AuthActivity.LoginFragment"
+        android:label="@string/login">
+
+        <action
+            android:id="@+id/login_to_registration"
+            app:destination="@id/registrationFrag" />
+    </fragment>
+    <fragment
+        android:id="@+id/registrationFrag"
+        android:name="com.example.fitmeapp.AuthActivity.RegisterFragment"
+        android:label="Registration">
+
+        <action
+            android:id="@+id/registration_to_login"
+            app:destination="@id/loginFragment" />
+
+        <action
+            android:id="@+id/registration_to_preference"
+            app:destination="@id/preference" />
+    </fragment>
+    <fragment
+        android:id="@+id/preference"
+        android:name="com.example.fitmeapp.AuthActivity.PreferenceFragment"
+        android:label="Preferences"/>
+
+</navigation>

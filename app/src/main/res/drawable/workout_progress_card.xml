@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="350dp"
+    android:height="280dp"
+    android:viewportWidth="300"
+    android:viewportHeight="180">
+
+    <!-- Background shape with concave indentation -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="
+            M20,0
+            L280,0
+            Q300,0 300,20
+            L300,80
+            Q300,100 280,100
+            L20,100
+            Q0,100 0,80
+            L0,20
+            Q0,0 20,0
+            Z
+            M275,50
+            a25,25 0 1,0 0,0.1
+            Z"/>
+
+    <!-- The circle that fits the indentation perfectly
+
+        <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M260,80
+            m 5,5
+            a25,25 0 1,1 50,0
+            a25,25 0 1,1 -50,0" />-->
+
+</vector>

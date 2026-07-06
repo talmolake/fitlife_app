@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="240dp"
+    android:viewportWidth="320"
+    android:viewportHeight="240">
+
+    <!-- Soft rounded rectangle / angled decorative shape -->
+    <path
+        android:fillColor="#FFF0F4"
+        android:pathData="M0,50 Q40,0 120,20 L260,0 L320,60 L290,160 Q220,220 120,200 Q40,180 0,120 Z"/>
+    <!-- Slight darker overlay -->
+    <path
+        android:fillColor="#FFD6E3"
+        android:fillAlpha="0.6"
+        android:pathData="M40,90 Q120,30 220,50 L300,30 L320,80 L270,140 Q200,180 120,160 Q60,150 40,120 Z"/>
+</vector>

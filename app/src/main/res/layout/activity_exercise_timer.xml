@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary_50"
+    android:padding="16dp"
+    android:id="@+id/exercise_timer">
+
+    <LinearLayout
+        android:id="@+id/main_content_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@drawable/quick_stats_card"
+        android:elevation="8dp"
+        android:clipToOutline="true"
+        android:outlineProvider="background">
+
+        <TextView
+            android:id="@+id/exercise_progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1 of 5 exercises"
+            android:textColor="@color/secondary_500"
+            android:textSize="16sp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="12dp"/>
+
+        <ProgressBar
+            style="@android:style/Widget.ProgressBar.Horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:id="@+id/progress_bar"
+            android:progress="20"
+            android:progressTint="@color/primary_500"
+            android:backgroundTint="@color/primary_200"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/exercise_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Push Ups"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/secondary_600"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:id="@+id/rep_counter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rep 1 of 10 | Next: Rep 2"
+            android:textSize="18sp"
+            android:textColor="@color/secondary_600"
+            android:layout_marginBottom="16dp"
+            android:layout_gravity="center"/>
+    </LinearLayout>
+
+    <!-- Instructions in Middle -->
+    <TextView
+        android:id="@+id/instructions_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Follow these instructions carefully for the exercise..."
+        android:textSize="16sp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:ellipsize="end"
+        android:maxLines="4"
+        android:layout_gravity="center"
+        android:padding="16dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <LinearLayout
+        android:id="@+id/buttons_above_timer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="bottom|center"
+        android:layout_marginBottom="130dp"
+        android:layout_marginTop="10dp">
+
+        <Button
+            android:id="@+id/pause_resume_btn"
+            android:layout_width="120dp"
+            android:layout_height="48dp"
+            android:text="Pause"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/primary_500"
+            android:elevation="6dp"
+            android:layout_marginEnd="16dp"
+            android:clipToOutline="true"
+            android:outlineProvider="background"/>
+
+        <Button
+            android:id="@+id/next_btn"
+            android:layout_width="120dp"
+            android:layout_height="48dp"
+            android:text="Next Rep"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/secondary_500"
+            android:elevation="6dp"
+            android:layout_marginStart="16dp"
+            android:clipToOutline="true"
+            android:outlineProvider="background"/>
+    </LinearLayout>
+
+
+    <FrameLayout
+        android:id="@+id/timer_card"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_gravity="bottom"
+        android:background="@drawable/quick_stats_card"
+        android:elevation="8dp"
+        android:clipToOutline="true"
+        android:outlineProvider="background"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/timer_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="01:00"
+                android:textSize="48sp"
+                android:textStyle="bold"
+                android:textColor="@color/primary_500"
+                android:layout_gravity="center_horizontal"/>
+        </LinearLayout>
+    </FrameLayout>
+
+</FrameLayout>

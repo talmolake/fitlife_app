@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- WHEN SELECTED - SHOW PURPLE BACKGROUND -->
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/primary_500"/> <!-- YOUR PURPLE COLOR -->
+            <corners android:radius="30dp"/> <!-- ROUNDED CORNERS -->
+        </shape>
+    </item>
+
+    <!-- WHEN NOT SELECTED - TRANSPARENT -->
+    <item>
+        <color android:color="@android:color/transparent"/>
+    </item>
+</selector>

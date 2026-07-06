@@ -1,0 +1,178 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AuthActivity.PreferenceFragment">
+
+    <include layout="@layout/common_background"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="vertical">
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="300dp"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="30dp"
+                android:layout_gravity="center"
+                android:layout_marginVertical="50dp"
+                app:cardBackgroundColor="#70FFFFFF"
+                app:strokeWidth="2dp"
+                app:strokeColor="@color/brand_black">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_gravity="center"
+                    android:layout_marginVertical="15dp">
+
+                    <com.google.android.material.textview.MaterialTextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Please fill in the following Details"
+                        android:textAlignment="center"
+                        android:textColor="@color/black"
+                        android:textStyle="bold"
+                        android:textSize="20sp" />
+
+                    <!-- Username -->
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:layout_width="250dp"
+                        android:layout_height="60dp"
+                        android:layout_marginVertical="10dp"
+                        app:boxBackgroundMode="outline"
+                        app:boxCornerRadiusTopStart="30dp"
+                        app:boxCornerRadiusTopEnd="30dp"
+                        app:boxCornerRadiusBottomStart="30dp"
+                        app:boxCornerRadiusBottomEnd="30dp"
+                        app:boxStrokeWidth="2dp"
+                        app:boxStrokeColor="@color/brand_black"
+                        app:boxBackgroundColor="@color/white">
+
+                        <com.google.android.material.textfield.TextInputEditText
+                            android:id="@+id/username"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:hint="Username"
+                            android:textColor="@color/black"
+                            android:textSize="18sp"
+                            android:padding="15dp"/>
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!-- Gender spinner -->
+                    <Spinner
+                        android:id="@+id/spinner_gender"
+                        android:layout_width="250dp"
+                        android:layout_height="60dp"
+                        android:layout_marginVertical="10dp"
+                        android:background="@drawable/spinner_background"/>
+
+                    <!-- Age and Weight in one row -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <Spinner
+                            android:id="@+id/spinner_age"
+                            android:layout_width="125dp"
+                            android:layout_height="60dp"
+                            android:layout_marginEnd="10dp"
+                            android:background="@drawable/spinner_background"/>
+
+                        <Spinner
+                            android:id="@+id/spinner_weight"
+                            android:layout_width="125dp"
+                            android:layout_height="60dp"
+                            android:background="@drawable/spinner_background"/>
+                    </LinearLayout>
+
+                    <!-- Fitness Goals spinner -->
+                    <Spinner
+                        android:id="@+id/spinner_fitness_goals"
+                        android:layout_width="250dp"
+                        android:layout_height="60dp"
+                        android:layout_marginVertical="10dp"
+                        android:background="@drawable/spinner_background"/>
+
+                    <!-- Preferred Workouts spinner -->
+                    <Spinner
+                        android:id="@+id/spinner_preferred_workouts"
+                        android:layout_width="250dp"
+                        android:layout_height="60dp"
+                        android:layout_marginVertical="10dp"
+                        android:background="@drawable/spinner_background"/>
+
+                    <!-- Checkboxes -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="20dp">
+
+                        <com.google.android.material.textview.MaterialTextView
+                            android:id="@+id/allow_notif"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Allow for Notifications"
+                            android:textColor="@color/black"
+                            android:textSize="20sp" />
+
+                        <com.google.android.material.checkbox.MaterialCheckBox
+                            android:id="@+id/notif_check"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:buttonTint="@color/brand_black" />
+
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:layout_gravity="center"
+                        android:layout_marginVertical="20dp">
+
+                        <com.google.android.material.textview.MaterialTextView
+                            android:id="@+id/allow_location"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Allow Location access"
+                            android:textColor="@color/black"
+                            android:textSize="20sp" />
+
+                        <com.google.android.material.checkbox.MaterialCheckBox
+                            android:id="@+id/location_check"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            app:buttonTint="@color/brand_black" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/proceed"
+                android:layout_width="250dp"
+                android:layout_height="60dp"
+                app:backgroundTint="@color/primary_600"
+                app:cornerRadius="30dp"
+                android:layout_gravity="center"
+                app:elevation="15dp"
+                android:translationZ="8dp"
+                android:text="Proceed"
+                android:textSize="20sp"/>
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

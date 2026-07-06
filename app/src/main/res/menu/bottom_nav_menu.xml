@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/home_nav"
+        android:icon="@drawable/home"
+        android:title="Home"/>
+
+    <item
+        android:id="@+id/nav_workouts"
+        android:icon="@drawable/weights"
+        android:title="Workouts"/>
+
+    <item
+        android:id="@+id/nav_progress"
+        android:icon="@drawable/progress"
+        android:title="Progress"/>
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/profile_user"
+        android:title="Profile"/>
+
+</menu>

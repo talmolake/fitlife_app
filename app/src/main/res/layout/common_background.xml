@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/common_bg_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primary_50">
+
+    <ImageView
+        android:id="@+id/blob_top_right"
+        android:layout_width="350dp"
+        android:layout_height="55dp"
+        android:src="@drawable/shape_blob"
+        android:alpha="0.28"
+        android:rotation="-30"
+        android:translationX="150dp"
+        android:translationY="70dp" />
+
+    <ImageView
+        android:id="@+id/blob_mid_left"
+        android:layout_width="350dp"
+        android:layout_height="55dp"
+        android:src="@drawable/shape_blob"
+        android:alpha="0.28"
+        android:rotation="-30"
+        android:translationX="-200dp"
+        android:translationY="370dp" />
+    <ImageView
+        android:id="@+id/blob_mid_right"
+        android:layout_width="350dp"
+        android:layout_height="55dp"
+        android:src="@drawable/shape_blob"
+        android:alpha="0.28"
+        android:rotation="-30"
+        android:layout_gravity="bottom|end"
+        android:translationX="180dp"
+        android:translationY="-260dp" />
+
+    <ImageView
+        android:id="@+id/blob_bottom_left"
+        android:layout_width="300dp"
+        android:layout_height="55dp"
+        android:src="@drawable/shape_blob"
+        android:alpha="0.28"
+        android:rotation="-30"
+        android:layout_gravity="bottom|start"
+        android:translationX="-150dp"
+        android:translationY="0dp" />
+
+</FrameLayout>

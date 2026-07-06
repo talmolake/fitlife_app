@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="200dp"
+    android:layout_height="200dp"
+    android:layout_margin="8dp"
+    android:elevation="6dp"
+    android:clipToOutline="true"
+    android:outlineProvider="background"
+    android:background="@drawable/quick_stats_card"
+    android:padding="10dp">
+
+    <!-- Background -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/quick_stats_card"/>
+
+    <!-- Content -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/exercise_name"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Exercise Name"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="@color/secondary_500"
+                android:maxLines="2"
+                android:ellipsize="end"/>
+
+            <ImageButton
+                android:id="@+id/resume_btn"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/pause"
+                android:elevation="4dp"
+                android:padding="6dp"/>
+        </LinearLayout>
+
+        <!-- Reps / Time -->
+        <TextView
+            android:id="@+id/exercise_reps_sets"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Reps: 10 | Time: 30s"
+            android:textSize="14sp"
+            android:textColor="@color/secondary_400"
+            android:layout_marginTop="6dp"/>
+
+        <!-- Calories -->
+        <TextView
+            android:id="@+id/exercise_calories"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Calories: 50"
+            android:textSize="14sp"
+            android:textColor="@color/secondary_400"
+            android:layout_marginTop="2dp"/>
+
+        <!-- Equipment -->
+        <TextView
+            android:id="@+id/exercise_equipment"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View Equipment"
+            android:textSize="14sp"
+            android:textColor="@color/primary_500"
+            android:layout_marginTop="4dp"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <!-- Instructions Button -->
+        <TextView
+            android:id="@+id/exercise_instructions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View Instructions"
+            android:textSize="14sp"
+            android:textColor="@color/primary_500"
+            android:clickable="true"
+            android:focusable="true"
+            android:layout_marginTop="4dp"/>
+
+        <!-- Progress Bar at bottom -->
+        <SeekBar
+            android:id="@+id/exercise_progress"
+            style="@android:style/Widget.ProgressBar.Horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:layout_marginTop="15dp"
+            android:thumb="@null"
+            android:progress="60"
+            android:progressTint="@color/primary_500"
+            android:backgroundTint="@color/primary_400"/>
+    </LinearLayout>
+
+</FrameLayout>
