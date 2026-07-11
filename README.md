@@ -68,8 +68,27 @@ Firebase provides cloud-based data storage and real-time synchronisation.
 
 ## Screenshots
 
-(Add screenshots here)
-
+<h4>Welcome screen:</h4> <br/>
+<img src="https://imgur.com/27xWMRh.png" height="50%" width="40%" alt="Welcome Screen"/>
+<br />
+<h4>Login screen:</h4> <br/>
+<img src="https://imgur.com/twRLYo3.png" height="50%" width="40%" alt="Welcome Screen"/>
+<br />
+<h4>Home screen:</h4> <br/>
+<img src="https://imgur.com/EFiXc4D.png" height="50%" width="40%" alt="Welcome Screen"/>
+<br />
+<h4>Workouts screen:</h4> <br/>
+<img src="https://imgur.com/tYJAC6F.png" height="50%" width="40%" alt="Welcome Screen"/>
+<br />
+<h4>Workout Details:</h4> <br/>
+<img src="https://imgur.com/oXFI8Bg.png" height="50%" width="40%" alt="Welcome Screen"/>
+<br />
+<h4>Exercise List:</h4> <br/>
+<img src="https://imgur.com/Ngy46fa.png" height="50%" width="40%" alt="Welcome Screen"/>
+<br />
+<h4>Progress screen:</h4> <br/>
+<img src="https://imgur.com/qmh88Lb.png" height="50%" width="40%" alt="Welcome Screen"/>
+<br />
 ---
 
 ## Development Highlights
